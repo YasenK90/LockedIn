@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LockedIn</string>
+    <string name="a11y_service_label">LockedIn — App Blocker</string>
+    <string name="a11y_service_description">Lets LockedIn detect when a blocked app opens so it can show your focus screen and keep you locked in. LockedIn never reads screen content.</string>
+</resources>

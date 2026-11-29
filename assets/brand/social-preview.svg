@@ -1,0 +1,45 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LockedIn — your attention, reclaimed">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F14"/>
+      <stop offset="1" stop-color="#0F1B2C"/>
+    </linearGradient>
+    <radialGradient id="sglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#sbg)"/>
+  <circle cx="640" cy="270" r="330" fill="url(#sglow)"/>
+  <circle cx="1200" cy="80" r="180" fill="url(#sglow)" opacity="0.4"/>
+
+  <!-- lock inside ring -->
+  <g transform="translate(640,240)">
+    <circle r="128" fill="none" stroke="#1A2330" stroke-width="15"/>
+    <path d="M 0,-128 A 128,128 0 1 1 -128,0" fill="none" stroke="url(#sring)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M -30,-16 v -34 a 30,30 0 0 1 60,0 v 34" fill="none" stroke="#2DD4BF" stroke-width="14" stroke-linecap="round"/>
+    <rect x="-52" y="-16" width="104" height="74" rx="17" fill="#2DD4BF"/>
+    <circle cx="0" cy="12" r="13" fill="#0B0F14"/>
+    <rect x="-5" y="19" width="10" height="20" rx="5" fill="#0B0F14"/>
+    <circle cx="66" cy="-84" r="16" fill="#F59E0B"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="640" y="460" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="800" fill="#E6EDF3">Locked<tspan fill="#2DD4BF">In</tspan></text>
+  <text x="640" y="516" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" fill="#8B98A9">Your attention, reclaimed.</text>
+
+  <!-- feature chips -->
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" text-anchor="middle">
+    <rect x="205" y="556" width="255" height="52" rx="26" fill="#1A2330"/>
+    <text x="332" y="590" fill="#2DD4BF">⏱ Pomodoro</text>
+    <rect x="512" y="556" width="255" height="52" rx="26" fill="#1A2330"/>
+    <text x="639" y="590" fill="#F59E0B">📵 Wall timer</text>
+    <rect x="819" y="556" width="255" height="52" rx="26" fill="#1A2330"/>
+    <text x="946" y="590" fill="#818CF8">🏆 Achievements</text>
+  </g>
+</svg>
